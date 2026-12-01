@@ -22,7 +22,10 @@ The project addresses idle cash drag in a 90/10 barbell structure by combining t
 | **Long-Only Bigram** | 7.32% | -4.07% | 0.86 | 1.80 |
 | **Final Hybrid (Long-Only + 3D Sig Cash Overlay)** | **11.59%** | **-4.07%** | **1.83** | **2.84** |
 
+
+
 <img width="1049" height="402" alt="image" src="https://github.com/user-attachments/assets/cf009aa7-1d87-42b8-8ddd-abd5ea3106af" />
+
 
 
 ## Quick Start
