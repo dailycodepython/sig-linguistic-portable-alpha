@@ -41,4 +41,4 @@ pip install -r requirements.txt
 python src/backtester.py
 ```
 
-*Дисклеймер: проект носит исключительно исследовательский характер.*
+
