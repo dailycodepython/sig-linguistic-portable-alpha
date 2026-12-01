@@ -25,10 +25,19 @@ The project addresses idle cash drag in a 90/10 barbell structure by combining t
 ## Quick Start
 
 ```bash
-git clone https://github.com
-cd sig-linguistic-portable-alpha
-pip install -r requirements.txt
-python src/backtester.py
+parts = ["https:/", "github.com", "dailycodepython", "sig-linguistic-portable-alpha.git"]
+url = "/".join(parts)
+
+!git clone {url}
+%cd sig-linguistic-portable-alpha
+!pip install -q -r requirements.txt
+!python src/backtester.py
+
+from IPython.display import Image, display
+from google.colab import files
+
+display(Image("hybrid_performance.png"))
+files.download("hybrid_performance.png")
 ```
 
 *For complete mathematical formulas, architecture details, and full source code, please refer to the referenced repository [sig-linguistic-portable-alpha](https://github.com/dailycodepython/sig-linguistic-portable-alpha).*
