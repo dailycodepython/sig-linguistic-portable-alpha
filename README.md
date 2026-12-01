@@ -43,11 +43,5 @@ files.download("hybrid_performance.png")
 *For complete mathematical formulas, architecture details, and full source code, please refer to the referenced repository [sig-linguistic-portable-alpha](https://github.com/dailycodepython/sig-linguistic-portable-alpha).*
 
 
-```bash
-git clone https://github.com
-cd sig-linguistic-portable-alpha
-pip install -r requirements.txt
-python src/backtester.py
-```
 
 
